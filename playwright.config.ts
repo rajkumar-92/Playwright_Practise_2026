@@ -21,7 +21,7 @@ export default defineConfig({
 
   //Shared settings for all the projects below
   use: {
-    headless: false,
+    headless: true,
     screenshot: 'on',
     video: 'retain-on-failure',
     trace: 'on-first-retry',
