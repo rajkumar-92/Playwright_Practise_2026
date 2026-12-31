@@ -75,14 +75,8 @@ for (const tab of allPages) {
     console.log("URL:", tab.url());
 
 }*/
-
-
 })
-
-
-
-
-test.only('Handle multiple tabs', async ({ browser }) => {
+test('Handle multiple tabs', async ({ browser }) => {
 
     const context = await browser.newContext();
     const page = await context.newPage();
@@ -124,8 +118,6 @@ test.only('Handle multiple tabs', async ({ browser }) => {
     for (const childPage of newPages) {
         console.log('Title:', await childPage.title());
     }
-
     console.log('Total tabs:', context.pages().length);
-
     await context.close();
 });

@@ -3,7 +3,7 @@ import { customTest } from '../utils_ts/test-base';
 import { POManager } from '../pageObjects_ts/POManager';
 import dataset from '../utils_ts/placeorderTestData.json';
 for (const data of dataset){
-test.only(`@Web Client App Login for ${data.productName}`,async({page})=>{
+test(`@Web Client App Login for ${data.productName}`,async({page})=>{
 const pOManager =  new POManager(page);
 const loginPage=pOManager.getLoginPage();
 await loginPage.goTo();

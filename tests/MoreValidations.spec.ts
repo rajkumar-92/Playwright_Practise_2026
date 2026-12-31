@@ -48,7 +48,7 @@ console.log(testCheck?.split(" ")[1])
 
 })
 
-test.only('screenshot and visual comparison',async({page})=>{
+test('screenshot and visual comparison',async({page})=>{
 await page.goto('https://rahulshettyacademy.com/AutomationPractice/')
 await expect(page.locator('#displayed-text')).toBeVisible()
 await page.locator('#displayed-text').screenshot({path:'partialscreenshot.png'})
